@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this manuscript or verification suite, please cite it as below."
+type: software
+title: "Exact Zonotope Intrinsic-Volume Renyi-Entropy Identities, Leverage-Score Ellipsoid Sandwiches, Marginal Steiner-Gram Laws, and Mixed-Volume Spectral Bounds"
+version: "v1.0.0"
+date-released: "2026-11-29"
+license: MIT
+repository-code: "https://github.com/lluiseriksson/zonotope-intrinsic-spectral-geometry"
+url: "https://airr.science/papers/ARR-2026-07YK8GG6HH8RKRPT/"
+authors:
+  - family-names: "Eriksson"
+    given-names: "Lluis"
+    affiliation: "Independent Researcher, Östersund, Sweden"
+    email: "editor@airr.science"
+keywords:
+  - zonotopes
+  - intrinsic volumes
+  - Cauchy-Binet identity
+  - statistical leverage scores
+  - Renyi entropy
+  - mixed volumes
