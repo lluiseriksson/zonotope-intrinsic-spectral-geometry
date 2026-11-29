@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this manuscript or verification suite, please cite it as below."
 type: software
 title: "Exact Zonotope Intrinsic-Volume Renyi-Entropy Identities, Leverage-Score Ellipsoid Sandwiches, Marginal Steiner-Gram Laws, and Mixed-Volume Spectral Bounds"
-version: "v1.0.1"
+version: "v1.0.2"
 date-released: "2026-11-29"
 license: MIT
 repository-code: "https://github.com/lluiseriksson/zonotope-intrinsic-spectral-geometry"
